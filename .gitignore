@@ -1,0 +1,9 @@
+.env
+botenv/
+__pycache__/
+*.pyc
+heart_model.pkl
+*.pkl
+
+CardioGuard-ai/
+CardioGuard-ai git repo token id/
